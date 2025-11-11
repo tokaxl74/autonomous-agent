@@ -1,0 +1,17 @@
+{
+  "name": "API Status Check",
+  "nodes": [
+    {
+      "parameters": {
+        "url": "http://localhost:3000/status",
+        "options": {}
+      },
+      "id": "1",
+      "name": "API Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [240, 300]
+    }
+  ],
+  "connections": {}
+}
